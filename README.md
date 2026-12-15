@@ -77,7 +77,7 @@
     <p><strong>Application Name:</strong> LinkRide</p>
     <p><strong>Package Name:</strong> <code>com.gabrieltetteh.linkride</code></p>
     <p><strong>Developer:</strong> Gabriel Tetteh</p>
-    <p><strong>Privacy Contact Email:</strong> <a href="mailto:[YOUR-SUPPORT-EMAIL@EXAMPLE.COM]">[YOUR-SUPPORT-EMAIL@EXAMPLE.COM]</a></p>
+    <p><strong>Privacy Contact Email:</strong> <a href="mailto:[gabrieltetteh838@gmail.com]">[YOUR-SUPPORT-EMAIL@EXAMPLE.COM]</a></p>
   </div>
 
   <p>This Privacy Policy describes how <strong>LinkRide</strong> ("we," "our," or "us") collects, uses, stores, shares, and protects user information when you use the LinkRide Android mobile application (package <code>com.gabrieltetteh.linkride</code>). By installing or using LinkRide, you agree to the practices described in this policy.</p>
@@ -161,12 +161,12 @@
   <p>You have the right to request permanent deletion of your LinkRide account and all associated personal data at any time using either method below:</p>
   <ol>
     <li><strong>In-App Deletion:</strong> Open the <strong>LinkRide</strong> app &rarr; go to <strong>Profile / Account Settings</strong> &rarr; tap <strong>Delete Account</strong> &rarr; confirm your request.</li>
-    <li><strong>Email / Web Deletion Request:</strong> Send an email to <a href="mailto:[YOUR-SUPPORT-EMAIL@EXAMPLE.COM]">[YOUR-SUPPORT-EMAIL@EXAMPLE.COM]</a> with the subject line <strong>"LinkRide Account Deletion Request"</strong> and include the email address or phone number registered to your account.</li>
+    <li><strong>Email / Web Deletion Request:</strong> Send an email to <a href="mailto:[gabrieltetteh838@gmail.com]">[YOUR-SUPPORT-EMAIL@EXAMPLE.COM]</a> with the subject line <strong>"LinkRide Account Deletion Request"</strong> and include the email address or phone number registered to your account.</li>
   </ol>
   <p><strong>Confirmation of Permanent Erasure:</strong> Once your request is verified, your user account, profile details, saved locations, and associated personal identifiers are <strong>permanently deleted</strong> from our active databases within <strong>7 business days</strong>—not merely deactivated. Any anonymized payment audit records required by law are stripped of personal account identifiers.</p>
 
   <h2>6. Children's Privacy</h2>
-  <p>LinkRide is intended for users aged <strong>18 and older</strong>. We do not knowingly collect personal information from children under the age of 13 (or under 18). If you believe a minor has provided personal data through LinkRide, please contact us immediately at <a href="mailto:[YOUR-SUPPORT-EMAIL@EXAMPLE.COM]">[YOUR-SUPPORT-EMAIL@EXAMPLE.COM]</a> so we can permanently delete the information.</p>
+  <p>LinkRide is intended for users aged <strong>18 and older</strong>. We do not knowingly collect personal information from children under the age of 13 (or under 18). If you believe a minor has provided personal data through LinkRide, please contact us immediately at <a href="mailto:[gabrieltetteh838@gmail.com]">[YOUR-SUPPORT-EMAIL@EXAMPLE.COM]</a> so we can permanently delete the information.</p>
 
   <h2>7. Changes to This Privacy Policy</h2>
   <p>We may update this Privacy Policy periodically to reflect app updates, new third-party integrations, or regulatory changes. Any updates will be posted directly on this page with an updated Effective Date.</p>
